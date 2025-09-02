@@ -17,7 +17,7 @@ module.exports = {
     ecmaVersion: 2018,
     sourceType: "module"
   },
-  plugins: ["react", "jsx-a11y", "import", "import-helpers", "react-hooks"],
+  plugins: ["react", "jsx-a11y", "import", "react-hooks"],
   rules: {
     "react/jsx-filename-extension": ["error", { extensions: [".js", ".jsx"] }],
     "import/prefer-default-export": "off",
@@ -32,17 +32,6 @@ module.exports = {
     "react-hooks/exhaustive-deps": "warn",
     "no-console": "off",
     "react/jsx-props-no-spreading": "off",
-    "import-helpers/order-imports": [
-      "warn",
-      {
-        newlinesBetween: "always",
-        groups: [
-          "module",
-          "/^~/",
-          ["parent", "sibling", "index"],
-        ],
-        alphabetize: { order: "asc", ignoreCase: true }
-      }
-    ],
+
   },
 };
